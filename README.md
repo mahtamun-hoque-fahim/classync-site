@@ -1,5 +1,8 @@
 # ClasSync site
 
+![License](https://img.shields.io/github/license/mahtamun-hoque-fahim/classync-site?style=flat-square&color=009688)
+![Stars](https://img.shields.io/github/stars/mahtamun-hoque-fahim/classync-site?style=flat-square)
+
 The landing page for [ClasSync](https://github.com/mahtamun-hoque-fahim/clasSync): a weekly class routine for Android and the web, with a silent lock-screen alert before each class.
 
 Next.js 16 (App Router, `output: "export"`), React 19, hand-written CSS, Google Sans, `lucide-react`. No server: `npm run build` writes static files to `out/`, which any static host can serve.
